@@ -9,7 +9,9 @@ Built with an LLMOps mindset and deployed using Docker, Kubernetes, and GCP.
 -----------
 
 Abhishek Khopade
+
 Aspiring ML Engineer | MLOps | LLMOps
+
 🔗 GitHub: https://github.com/ABHISHEKKHOPADE
 
 🚀 Key Highlights
