@@ -85,10 +85,15 @@ Cloud: Google Cloud Platform (GCP)
 ⚙️ Quick Start (Local)
 ---------------------------
 git clone https://github.com/ABHISHEKKHOPADE/AI-ANIME-SUGGESTOR.git
+
 cd AI-ANIME-SUGGESTOR
+
 python -m venv venv
+
 venv\Scripts\activate
+
 pip install -r requirements.txt
+
 streamlit run app/app.py
 
 
