@@ -1,0 +1,11 @@
+[2026-01-28 16:00:30,074] INFO - Intializing Recommdation Pipeline
+[2026-01-28 16:01:02,989] INFO - Use pytorch device_name: cpu
+[2026-01-28 16:01:02,990] INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+[2026-01-28 16:01:12,153] INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+[2026-01-28 16:01:13,216] ERROR - Failed to send telemetry event ClientStartEvent: capture() takes 1 positional argument but 3 were given
+[2026-01-28 16:01:13,221] ERROR - Failed to send telemetry event ClientCreateCollectionEvent: capture() takes 1 positional argument but 3 were given
+[2026-01-28 16:01:16,474] INFO - Pipleine intialized sucesfully...
+[2026-01-28 16:01:33,156] INFO - Recived a query  light hearted anime with school settings
+[2026-01-28 16:01:33,455] ERROR - Failed to send telemetry event CollectionQueryEvent: capture() takes 1 positional argument but 3 were given
+[2026-01-28 16:01:34,474] INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+[2026-01-28 16:01:34,539] INFO - Recommendation generated sucesfulyy...

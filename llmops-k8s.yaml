@@ -1,0 +1,43 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: abhi-app
+  labels:
+    app: abhi
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: abhi
+  template:
+    metadata:
+      labels:
+        app: abhi
+    spec:
+      containers:
+      - name: abhi-container
+        image: abhi-app:latest
+        imagePullPolicy: IfNotPresent
+        ports:
+          - containerPort: 8501
+        envFrom:
+          - secretRef:
+              name: abhi-secrets
+---
+
+## service
+apiVersion: v1
+kind: Service
+metadata:
+  name: abhi-service
+spec:
+  type: LoadBalancer 
+  
+  selector:
+    app: abhi
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 8501
+
+

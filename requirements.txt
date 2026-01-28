@@ -1,0 +1,18 @@
+# LangChain ecosystem (let pip resolve core)
+langchain==0.3.27
+langchain-community==0.3.27
+
+# Providers
+langchain-groq==0.3.8
+langchain-huggingface==0.1.1
+
+# Vector DB
+chromadb==0.5.3
+
+# Embeddings
+sentence-transformers==3.0.1
+
+# App
+streamlit==1.38.0
+pandas>=2.0,<3.0
+python-dotenv==1.0.1
