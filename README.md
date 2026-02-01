@@ -1,115 +1,204 @@
-🎌 AI Anime Suggestor
-----------------------
+# 🎌 Multi-AI Agent System
 
-AI Anime Suggestor is an LLM-powered anime recommendation system that provides personalized anime suggestions using semantic search and vector databases.
-Built with an LLMOps mindset and deployed using Docker, Kubernetes, and GCP.
+A **production-oriented Multi-AI Agent System** that allows users to interact with multiple AI agents through a web interface.
+This project focuses not only on AI functionality but also on **backend architecture, containerization, and CI/CD automation**.
 
+---
 
-👤 Author
------------
+## 👤 Author
 
-Abhishek Khopade
+**Abhishek Khopade**
 
-Aspiring ML Engineer | MLOps | LLMOps
+Aspiring **ML Engineer | MLOps | LLMOps**
 
-🔗 GitHub: https://github.com/ABHISHEKKHOPADE
+🔗 GitHub:
+[https://github.com/ABHISHEKKHOPADE](https://github.com/ABHISHEKKHOPADE)
 
-🚀 Key Highlights
-------------------
+---
 
-Context-aware anime recommendations
+## 🚀 Features
 
-LLM-powered reasoning (Groq + LangChain)
+* Multi-Agent AI interaction
+* FastAPI backend APIs
+* Streamlit frontend UI
+* LangChain / LangGraph orchestration
+* Groq LLM integration
+* Docker containerization
+* Jenkins CI/CD pipeline
+* SonarQube static code analysis
+* Error handling & modular architecture
 
-Vector search with ChromaDB
+---
 
-Streamlit-based interactive UI
+## 🧱 Tech Stack
 
-Dockerized & Kubernetes-ready
+### Backend
 
-Cloud deployment on Google Cloud Platform
+* Python
+* FastAPI
+* LangChain / LangGraph
+* Groq LLM
 
-🧠 How It Works
-----------------------
+### Frontend
 
-User enters anime preferences
+* Streamlit
 
-Text converted to embeddings (HuggingFace)
+### DevOps & Tools
 
-Relevant context retrieved from ChromaDB
+* Docker
+* Jenkins
+* SonarQube
+* Git & GitHub
 
-LLM generates structured recommendations
+---
 
-Results shown via Streamlit UI
+## 🏗️ Project Architecture
 
-🏗️ Architecture Diagram
------------------------------
+```
 User
-  |
-  v
+  ↓
 Streamlit UI
-  |
-  v
-LangChain Pipeline
-  |
-  |---> HuggingFace Embeddings
-  |
-  |---> ChromaDB (Vector Search)
-  |
-  v
-Groq LLM
-  |
-  v
-Anime Recommendations
+  ↓
+FastAPI Backend
+  ↓
+AI Agents (LangChain / LangGraph + Groq)
+  ↓
+Docker
+  ↓
+Jenkins CI/CD Pipeline
+  ↓
+SonarQube Analysis
+```
 
+---
 
-🛠️ Tech Stack
---------------------
+## 📂 Project Structure
 
-Language: Python 3.11
+```
+MULTI-AI-AGENT-SYSTEM
+│
+├── app/
+│   ├── core/
+│   ├── config/
+│   ├── common/
+│   └── main.py
+│
+├── frontend/
+│   └── streamlit_app.py
+│
+├── Dockerfile
+├── Jenkinsfile
+├── requirements.txt
+└── README.md
+```
 
-LLM: Groq
+---
 
-Framework: LangChain
+## ⚙️ Setup Instructions
 
-Vector DB: ChromaDB
+### 1. Clone Repository
 
-Embeddings: Sentence Transformers
+```bash
+git clone https://github.com/ABHISHEKKHOPADE/MULTI-AI-AGENT-SYSTEM.git
+cd MULTI-AI-AGENT-SYSTEM
+```
 
-UI: Streamlit
+### 2. Create Virtual Environment
 
-Containerization: Docker
-
-Orchestration: Kubernetes
-
-Cloud: Google Cloud Platform (GCP)
-
-⚙️ Quick Start (Local)
----------------------------
-git clone https://github.com/ABHISHEKKHOPADE/AI-ANIME-SUGGESTOR.git
-
-cd AI-ANIME-SUGGESTOR
-
+```bash
 python -m venv venv
+```
 
+**Activate Environment**
+
+**Windows**
+
+```bash
 venv\Scripts\activate
+```
 
+**Linux / Mac**
+
+```bash
+source venv/bin/activate
+```
+
+### 3. Install Dependencies
+
+```bash
 pip install -r requirements.txt
+```
 
-streamlit run app/app.py
+### 4.Run code
 
-
-Set env variable:
-
-GROQ_API_KEY=your_api_key
-
-☸️ Kubernetes (GCP)
-kubectl create secret generic llmops-secrets \
---from-literal=GROQ_API_KEY=your_api_key
-
-kubectl apply -f k8s.yaml
+```bash
+python main.py
+```
 
 
-Access via NodePort / LoadBalancer
+## 🐳 Docker Setup
 
------------------------------------------------------
+### Build Image
+
+```bash
+docker build -t multi-ai-agent .
+```
+
+### Run Container
+
+```bash
+docker run -p 8000:8000 multi-ai-agent
+```
+
+---
+
+## 🔄 CI/CD Pipeline (Jenkins)
+
+**Pipeline Stages**
+
+* Pull code from GitHub
+* Clone repository into Jenkins workspace
+* Run SonarQube static code analysis
+
+
+---
+
+## 🔍 SonarQube Integration
+
+SonarQube helps in:
+
+* Detecting **bugs**
+* Identifying **security vulnerabilities**
+* Finding **code smells**
+* Measuring **code quality metrics**
+
+This ensures **clean, maintainable, and production-ready code**.
+
+---
+
+## 🧪 Future Improvements
+
+* Authentication & Authorization
+* Monitoring & Logging
+* Automated Testing
+* Kubernetes Deployment
+* Cloud Deployment
+
+---
+
+## 📚 Key Learnings
+
+* CI/CD automation using Jenkins
+* Docker networking & containerization
+* Static code analysis with SonarQube
+* Multi-agent AI orchestration
+* Backend API structuring
+
+---
+
+## 🤝 Contribution
+
+Pull requests are welcome.
+For major changes, please open an issue first to discuss what you would like to change.
+
+
