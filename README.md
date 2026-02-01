@@ -1,7 +1,7 @@
-# 🎌 Multi-AI Agent System
+# 🎌 AI Anime Suggestor
 
-A **production-oriented Multi-AI Agent System** that allows users to interact with multiple AI agents through a web interface.
-This project focuses not only on AI functionality but also on **backend architecture, containerization, and CI/CD automation**.
+**AI Anime Suggestor** is an **LLM-powered Anime Recommendation System** that provides personalized anime suggestions using **semantic search** and **vector databases**.
+The project focuses on **LLMOps concepts, prompt pipelines, embeddings, and containerized deployment**.
 
 ---
 
@@ -16,91 +16,77 @@ Aspiring **ML Engineer | MLOps | LLMOps**
 
 ---
 
-## 🚀 Features
+## 🚀 Key Highlights
 
-* Multi-Agent AI interaction
-* FastAPI backend APIs
-* Streamlit frontend UI
-* LangChain / LangGraph orchestration
-* Groq LLM integration
-* Docker containerization
-* Jenkins CI/CD pipeline
-* SonarQube static code analysis
-* Error handling & modular architecture
+* Context-aware anime recommendations
+* LLM-powered reasoning using **Groq + LangChain**
+* Vector similarity search with **ChromaDB**
+* Interactive **Streamlit UI**
+* Semantic search using embeddings
+* Modular and scalable architecture
+* **Dockerized deployment**
 
 ---
 
-## 🧱 Tech Stack
+## 🧠 How It Works
 
-### Backend
-
-* Python
-* FastAPI
-* LangChain / LangGraph
-* Groq LLM
-
-### Frontend
-
-* Streamlit
-
-### DevOps & Tools
-
-* Docker
-* Jenkins
-* SonarQube
-* Git & GitHub
+1. User enters anime preferences or keywords
+2. Input text is converted into **embeddings** using HuggingFace models
+3. Relevant anime context is retrieved from **ChromaDB Vector Database**
+4. **Groq LLM** processes retrieved context and generates structured recommendations
+5. Results are displayed through the **Streamlit UI**
 
 ---
 
-## 🏗️ Project Architecture
+## 🏗️ Architecture Flow
 
 ```
 User
   ↓
 Streamlit UI
   ↓
-FastAPI Backend
+LangChain Pipeline
+  ├── HuggingFace Embeddings
+  ├── ChromaDB Vector Search
   ↓
-AI Agents (LangChain / LangGraph + Groq)
+Groq LLM
   ↓
-Docker
-  ↓
-Jenkins CI/CD Pipeline
-  ↓
-SonarQube Analysis
+Anime Recommendations
 ```
 
 ---
 
-## 📂 Project Structure
+## 🛠️ Tech Stack
 
-```
-MULTI-AI-AGENT-SYSTEM
-│
-├── app/
-│   ├── core/
-│   ├── config/
-│   ├── common/
-│   └── main.py
-│
-├── frontend/
-│   └── streamlit_app.py
-│
-├── Dockerfile
-├── Jenkinsfile
-├── requirements.txt
-└── README.md
-```
+### Core
+
+* **Python 3.11**
+* **LangChain**
+* **Groq LLM**
+
+### AI / Data
+
+* **HuggingFace Sentence Transformers**
+* **ChromaDB (Vector Database)**
+
+### Frontend
+
+* **Streamlit**
+
+### DevOps / Tools
+
+* **Docker**
+* **Git & GitHub**
 
 ---
 
-## ⚙️ Setup Instructions
+## ⚙️ Quick Start (Local Setup)
 
 ### 1. Clone Repository
 
 ```bash
-git clone https://github.com/ABHISHEKKHOPADE/MULTI-AI-AGENT-SYSTEM.git
-cd MULTI-AI-AGENT-SYSTEM
+git clone https://github.com/ABHISHEKKHOPADE/AI-ANIME-SUGGESTOR.git
+cd AI-ANIME-SUGGESTOR
 ```
 
 ### 2. Create Virtual Environment
@@ -129,76 +115,73 @@ source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-### 4.Run code
+### 4. Set Environment Variable
 
 ```bash
-python main.py
+GROQ_API_KEY=your_api_key
+HUGGUNGFACE_API_KEY=your_api_key
 ```
 
+### 5. Run Application
+
+```bash
+streamlit run app/app.py
+```
+
+---
 
 ## 🐳 Docker Setup
 
 ### Build Image
 
 ```bash
-docker build -t multi-ai-agent .
+docker build -t ai-anime-suggestor .
 ```
 
 ### Run Container
 
 ```bash
-docker run -p 8000:8000 multi-ai-agent
+docker run -p 8501:8501 ai-anime-suggestor
 ```
 
 ---
 
-## 🔄 CI/CD Pipeline (Jenkins)
+## 🔍 Core Concepts Demonstrated
 
-**Pipeline Stages**
-
-* Pull code from GitHub
-* Clone repository into Jenkins workspace
-* Run SonarQube static code analysis
-
-
----
-
-## 🔍 SonarQube Integration
-
-SonarQube helps in:
-
-* Detecting **bugs**
-* Identifying **security vulnerabilities**
-* Finding **code smells**
-* Measuring **code quality metrics**
-
-This ensures **clean, maintainable, and production-ready code**.
+* Semantic Search
+* Vector Databases
+* Embeddings & Similarity Matching
+* Prompt Engineering
+* LLM Orchestration with LangChain
+* LLMOps Project Structure
+* Containerization with Docker
 
 ---
 
 ## 🧪 Future Improvements
 
-* Authentication & Authorization
-* Monitoring & Logging
-* Automated Testing
-* Kubernetes Deployment
-* Cloud Deployment
+* User authentication & profiles
+* Hybrid recommendation system
+* Feedback-based personalization
+* Automated testing pipeline
+* CI/CD integration
 
 ---
 
 ## 📚 Key Learnings
 
-* CI/CD automation using Jenkins
-* Docker networking & containerization
-* Static code analysis with SonarQube
-* Multi-agent AI orchestration
-* Backend API structuring
+* Building LLM pipelines end-to-end
+* Working with vector databases
+* Embedding generation & retrieval
+* Prompt structuring for recommendations
+* UI + LLM integration
+* Docker deployment workflow
 
 ---
 
 ## 🤝 Contribution
 
 Pull requests are welcome.
-For major changes, please open an issue first to discuss what you would like to change.
+For major changes, open an issue first to discuss improvements.
 
-
+---
