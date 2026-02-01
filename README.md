@@ -4,6 +4,8 @@
 The project focuses on **LLMOps concepts, prompt pipelines, embeddings, and containerized deployment**.
 
 ---
+<img width="1913" height="869" alt="image" src="https://github.com/user-attachments/assets/cb1eb2b0-0fbf-41ee-b25c-ea9e00eb7334" />
+
 
 ## 👤 Author
 
